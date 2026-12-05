@@ -6,7 +6,7 @@ every account that voted on a change as a reviewer, so Renovate finds itself
 among the reviewers of the change, takes it as already reviewed, and nobody is
 told about the failure.
 
-Proposed fix: https://github.com/renovatebot/renovate/pull/TBD
+Proposed fix: https://github.com/renovatebot/renovate/pull/48651
 Related: https://github.com/renovatebot/renovate/pull/48020 (a failed change
 reads as `red`)
 

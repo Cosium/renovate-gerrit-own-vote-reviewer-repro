@@ -1,0 +1,8 @@
+{
+  "name": "own-vote-reviewer-demo",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "6.0.0"
+  }
+}
